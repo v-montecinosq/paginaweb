@@ -1,0 +1,30 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Inicio",
+    "section": "",
+    "text": "Párrafo de ejemplo para ver el tema y la tipografía aplicados."
+  },
+  {
+    "objectID": "index.html#sección-uno",
+    "href": "index.html#sección-uno",
+    "title": "Inicio",
+    "section": "",
+    "text": "Párrafo de ejemplo para ver el tema y la tipografía aplicados."
+  },
+  {
+    "objectID": "index.html#sección-dos",
+    "href": "index.html#sección-dos",
+    "title": "Inicio",
+    "section": "Sección dos",
+    "text": "Sección dos\nOtro bloque para verificar que el TOC lateral aparece correctamente.\n\nSubsección\nContenido anidado para probar toc-depth: 3."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  }
+]

@@ -1,0 +1,23 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "prototipo-web"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - about.qmd
+    background: "#9b2626"
+      
+
+format:
+  html:
+    theme:
+      - darkly
+    css: styles.css
+    toc: true
+
+
+

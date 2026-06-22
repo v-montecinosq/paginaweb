@@ -1,0 +1,15 @@
+---
+title: "Inicio"
+---
+
+## Sección uno
+
+Párrafo de ejemplo para ver el tema y la tipografía aplicados.
+
+## Sección dos
+
+Otro bloque para verificar que el TOC lateral aparece correctamente.
+
+### Subsección
+
+Contenido anidado para probar `toc-depth: 3`.
